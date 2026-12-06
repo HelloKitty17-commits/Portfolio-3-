@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanchit's personal portfolio website">
+  <title>Sanchit | Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <h1>SANCHIT<span>.</span></h1>
+  </div>
+
+  <div class="cursor"></div>
+  <div class="cursor-dot"></div>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">S<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-button">Let's Talk ↗</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+        <h1>I'm <span>Sanchit.</span></h1>
+        <h2>I build things for the <span id="changingText">digital world.</span></h2>
+        <p class="hero-description">
+          Technology enthusiast exploring programming, data,
+          and digital solutions. Always learning. Always creating.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-btn">Explore My Work ↗</a>
+          <a href="#about" class="secondary-btn">Discover More</a>
+        </div>
+      </div>
+
+      <div class="orb-wrap" id="orbWrap">
+        <div class="orb">
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+          <div class="orb-core"></div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span> SCROLL TO EXPLORE
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-label reveal">01 / ABOUT ME</div>
+      <div class="about-grid">
+        <div class="about-heading reveal">
+          <h2>Curiosity drives<br>everything<span>.</span></h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            Hey! I'm Sanchit, a technology enthusiast passionate
+            about exploring the digital world and discovering
+            new possibilities through technology.
+          </p>
+          <p>
+            I'm interested in programming, data entry, data handling,
+            and data analysis. I also enjoy learning how customized
+            software can help companies improve their work.
+          </p>
+          <p>
+            My goal is to keep learning, develop practical skills,
+            and turn ideas into useful digital solutions.
+          </p>
+          <a href="#contact" class="text-link">Let's connect ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-label reveal">02 / MY SKILLS</div>
+      <h2 class="section-title reveal">Things I'm <span>exploring.</span></h2>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <span class="skill-number">01</span>
+          <div class="skill-icon">⌨</div>
+          <h3>Programming</h3>
+          <p>Learning to build useful digital solutions through code.</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">02</span>
+          <div class="skill-icon">▤</div>
+          <h3>Data Entry</h3>
+          <p>Organizing and entering information accurately.</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">03</span>
+          <div class="skill-icon">◫</div>
+          <h3>Data Handling</h3>
+          <p>Managing, arranging, and maintaining information.</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">04</span>
+          <div class="skill-icon">⌁</div>
+          <h3>Data Analysis</h3>
+          <p>Exploring information to find useful insights.</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">05</span>
+          <div class="skill-icon">◇</div>
+          <h3>Customized Software</h3>
+          <p>Exploring software solutions designed for company needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-label reveal">03 / SELECTED WORK</div>
+      <h2 class="section-title reveal">Ideas into <span>reality.</span></h2>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-visual visual-one">
+            <span>01</span>
+            <div class="visual-symbol">✳</div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Personal Portfolio</h3>
+              <p>A digital space to showcase my journey.</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-two">
+            <span>02</span>
+            <div class="visual-symbol">⌘</div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Digital Experiments</h3>
+              <p>Exploring creative ideas through technology.</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-three">
+            <span>03</span>
+            <div class="visual-symbol">◈</div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Software Concepts</h3>
+              <p>Exploring practical software solutions.</p>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </article>
+      </div>
+      <p class="project-note">These are showcase concepts. Add your real project links and screenshots as you build them.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-label reveal">04 / GET IN TOUCH</div>
+      <div class="contact-content reveal">
+        <p class="eyebrow">HAVE AN IDEA?</p>
+        <h2>Let's create<br>something <span>great.</span></h2>
+        <p class="contact-description">
+          Have a project, opportunity, or just want to say hello?
+          My inbox is always open.
+        </p>
+
+        <a href="mailto:ujjawalwarrior16@gmail.com" class="primary-btn">
+          Send Me an Email ↗
+        </a>
+
+        <div class="contact-details">
+          <div>
+            <span>EMAIL</span>
+            <a href="mailto:ujjawalwarrior16@gmail.com">
+              ujjawalwarrior16@gmail.com
+            </a>
+          </div>
+          <div>
+            <span>PHONE</span>
+            <a href="tel:+918053755903">+91 8053755903</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">S<span>.</span></a>
+    <p>Designed with curiosity by Sanchit.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
